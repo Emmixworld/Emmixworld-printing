@@ -117,12 +117,12 @@ h3 {
     z-index: 9999;
 
     background-color: #ff4c68;
-    padding: 15px 6%;
+    padding: 15px 0;
 }
 
 /* Navbar container */
 .custom-navbar .container-fluid {
-    padding-left: 6.6%;
+    padding-left: 7%;
     padding-right: 6%;
 }
 
@@ -174,7 +174,8 @@ h3 {
     font-family: 'Ubuntu', sans-serif;
     font-size: 1.5rem;
     font-weight: bold;
-    margin-right: auto;
+    margin-left: 0;
+    padding-left: 0;
 }
 
 /* Navigation links positioning */
